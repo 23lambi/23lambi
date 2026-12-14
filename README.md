@@ -1,175 +1,103 @@
 <div align="center">
 
-  <img src="./lampros.svg" width="100%" alt="Lampros Patas" />
+# Lampros Patas
 
-  <br><br>
+**Software Developer**
 
-  <a href="https://github.com/23lambi?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=85F5DD" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=23lambi&style=for-the-badge&color=7655D9&label=PROFILE+VIEWS" />
+Python &nbsp; / &nbsp; C++ &nbsp; / &nbsp; Linux
+
+<sub>Germany &nbsp; · &nbsp; Computer Science & Telecommunications</sub>
+
+<br>
+
+[Projects](#projects) &nbsp; · &nbsp; [Technologies](#technologies) &nbsp; · &nbsp; [Homelab](#homelab) &nbsp; · &nbsp; [Repositories](https://github.com/23lambi?tab=repositories)
 
 </div>
 
 <br>
 
-## About me
+## About
 
-I'm **Lampros**, a Software Developer based in Germany with a degree
-in Computer Science & Telecommunications from the University of Ioannina.
+I'm a software developer based in Germany with a degree in
+**Computer Science & Telecommunications** from the University of Ioannina.
 
-I enjoy building backend services, developing desktop applications,
-exploring low-level programming and managing my own Linux infrastructure.
+My interests lie at the intersection of software engineering, systems
+programming and infrastructure. I enjoy understanding how things work
+under the hood, building applications from scratch and experimenting
+with new technologies.
 
-- 🎓 BSc Computer Science & Telecommunications
-- 🐍 Python and backend development
-- ⚙️ C++ and systems programming
-- 🐧 Linux, networking and self-hosting
-- 🌍 Germany
+Most of my work revolves around **Python**, **C++** and **Linux**.
 
 <br>
 
-## Featured projects
+## Projects
 
-<table width="100%">
-<tr>
-<td colspan="2" valign="top">
+### 01 &nbsp; [Cerberus AI ↗](https://github.com/23lambi/Cerberus-ai)
 
-<sub>01　 /　 ARTIFICIAL INTELLIGENCE</sub>
+A desktop AI workspace for conversations, document analysis and research.
+Designed around local data storage, with support for both local AI
+models and cloud providers.
 
-### [Cerberus AI ↗](https://github.com/23lambi/Cerberus-ai)
-
-A desktop AI workspace designed for conversations, document analysis
-and research. Supports local AI models and cloud providers while
-keeping workspace data stored locally.
-
-<img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" height="38" />
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<sub>02　 /　 COMPUTER GRAPHICS</sub>
-
-### [OpenGL 3D Scene ↗](https://github.com/23lambi/computer-graphics-OpenGL-3D-Scene)
-
-Interactive 3D graphics application featuring geometric objects,
-real-time transformations and user controls.
-
-`C++` `OpenGL` `GLUT`
-
-</td>
-
-<td width="50%" valign="top">
-
-<sub>03　 /　 APPLICATION DEVELOPMENT</sub>
-
-### [Finance Tracker ↗](https://github.com/23lambi/finance_tracker_app)
-
-A personal finance application designed to track everyday expenses
-and manage personal finances.
-
-`Dart`
-
-</td>
-</tr>
-</table>
+`Python` `Artificial Intelligence` `Desktop Application`
 
 <br>
 
-## Technology stack
+### 02 &nbsp; [OpenGL 3D Scene ↗](https://github.com/23lambi/computer-graphics-OpenGL-3D-Scene)
 
-<div align="center">
+An interactive 3D graphics project exploring rendering, geometric
+transformations and real-time interaction.
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,dart&perline=3&theme=dark" />
-
-</td>
-<td align="center" width="33%">
-
-**Development**
-
-<img src="https://skillicons.dev/icons?i=fastapi,git,github,cmake,neovim,vscode&perline=3&theme=dark" />
-
-</td>
-<td align="center" width="33%">
-
-**Infrastructure**
-
-<img src="https://skillicons.dev/icons?i=linux,docker,nginx,debian,bash,grafana&perline=3&theme=dark" />
-
-</td>
-</tr>
-</table>
-
-</div>
+`C++` `OpenGL` `GLUT` `Computer Graphics`
 
 <br>
 
-## Beyond software
+### 03 &nbsp; [Finance Tracker ↗](https://github.com/23lambi/finance_tracker_app)
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+A personal finance application for tracking expenses and managing
+everyday finances.
 
-### 🖥️ Development environment
-
-| Component | Technology |
-|:----------|:-----------|
-| OS | CachyOS |
-| Desktop | Hyprland |
-| Editor | Neovim |
-| Terminal | Kitty |
-| Shell | Fish |
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Homelab
-
-| Component | Technology |
-|:----------|:-----------|
-| Virtualization | Proxmox |
-| Containers | Docker |
-| Monitoring | Grafana |
-| Metrics | Prometheus |
-| Proxy | Nginx |
-
-</td>
-</tr>
-</table>
+`Dart` `Mobile Development`
 
 <br>
 
-## Currently exploring
-
-- Advanced Python and backend architecture
-- Modern C++ and memory management
-- Data structures and algorithms
-- Linux systems and network administration
-- AI-powered applications and automation
+[**View all repositories →**](https://github.com/23lambi?tab=repositories)
 
 <br>
 
----
+## Technologies
 
-<div align="center">
+| | |
+|:---|:---|
+| **Languages** | `Python` `C++` `C` `Java` `Dart` |
+| **Backend** | `FastAPI` `REST APIs` `Uvicorn` |
+| **Development** | `Git` `GitHub` `CMake` `Neovim` |
+| **Operating Systems** | `Linux` `Debian` `CachyOS` `Windows` |
+| **Infrastructure** | `Docker` `Proxmox` `Nginx` |
+| **Monitoring** | `Grafana` `Prometheus` |
+| **Networking** | `TCP/IP` `DNS` `DHCP` `VLANs` |
 
-### Let's build something.
+<br>
 
-<a href="https://github.com/23lambi">
-  <img src="https://img.shields.io/badge/GitHub-23lambi-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+## Homelab
 
-<br><br>
+Outside of software development, I maintain a personal homelab where
+I experiment with virtualization, networking, self-hosted services
+and infrastructure management.
 
-<sub>Designed & developed by Lampros Patas</sub>
+- **Virtualization** — Proxmox VE and Linux virtual machines
+- **Containers** — Docker and Portainer
+- **Networking** — UniFi, DNS and network segmentation
+- **Monitoring** — Prometheus, Grafana and Uptime Kuma
+- **Self-hosting** — Nginx Proxy Manager, Pi-hole and Tailscale
 
-</div>
+<br>
+
+## Workspace
+
+```yaml
+operating_system: CachyOS
+window_manager:   Hyprland
+editor:           Neovim
+terminal:         Kitty
+shell:            Fish
+version_control:  Git
