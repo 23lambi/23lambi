@@ -1,88 +1,24 @@
 
 
-<div align="center">
+<div align="center"><sub><code>23lambi@linux ~ $ whoami</code></sub>
+Lampros Patas
+Software Developer · Germany
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2400&pause=1600&color=E44965&center=true&vCenter=true&width=420&height=40&lines=Python+%2F+Backend+development;C%2B%2B+%2F+Real-time+graphics;Linux+%2F+Self-hosting" alt="Python backend development, C++ graphics and Linux self-hosting" /></div>
+I build Python tools and APIs, explore real-time graphics with C++, and run a Linux homelab. I studied Computer Science & Telecommunications at the University of Ioannina.
+Selected projects
+Cerberus AI ↗  ·  Python
+A desktop app for chat, document analysis, and research. Switch between local models and cloud providers while keeping your workspace on your machine.
 
-# ⚡ LAMPROS PATAS
+OpenGL 3D Scene ↗  ·  C++ OpenGL GLUT
+An interactive graphics demo with real-time controls for a cube, a sphere, and a 2D polygon.
 
-### Software Developer · Python · C++ · Linux
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=FF647C&center=true&vCenter=true&width=520&lines=Computer+Science+Graduate;Python+%26+Backend+Development;C%2B%2B+%26+Systems+Programming;Linux+%26+Open+Source+Enthusiast" alt="Typing SVG" />
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=23lambi&color=dc4762&style=flat-square)
-
-</div>
-
----
-
-### `> whoami`
-
-```python
-developer = {
-    "name": "Lampros Patas",
-    "education": "BSc Computer Science & Telecommunications",
-    "location": "Germany",
-    "main_language": "Python",
-    "interests": [
-        "Backend Development",
-        "Systems Programming",
-        "Software Engineering",
-        "Linux & Open Source"
-    ],
-}
-```
-
-### `> tech_stack`
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,dart&theme=dark" alt="Programming languages" />
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,neovim,cmake&theme=dark" alt="Development tools" />
-
-**Systems & Infrastructure**
-
-<img src="https://skillicons.dev/icons?i=linux,docker,debian,bash,nginx&theme=dark" alt="Systems and infrastructure" />
-
-</div>
-
----
-
-### `> currently_learning`
-
-- Python backend development
-- Data structures & algorithms
-- Software architecture & design patterns
-- C++ and low-level programming
-
----
-
-### `> development_environment`
-
-```text
-OS       CachyOS / Linux
-WM       Hyprland
-Editor   Neovim
-Shell    Fish
-Terminal Kitty
-Lab      Proxmox / Docker
-```
-
----
-
-### `> connect`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-23lambi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/23lambi)
-
-<br/>
-
-**Code. Build. Learn. Repeat.**
-
-</div>
+Finance Tracker ↗  ·  Dart
+A personal finance app for tracking spending.
+My toolkit
+<img src="https://skillicons.dev/icons?i=python,fastapi,cpp,c,cmake,dart,linux,docker,nginx,git,neovim,bash&perline=6&theme=dark" width="310" alt="Python, FastAPI, C++, C, CMake, Dart, Linux, Docker, Nginx, Git, Neovim and Bash" />Inside my homelab
+I run Docker services on Proxmox and use Prometheus and Grafana to see how they perform. My daily setup is CachyOS with Hyprland, Kitty, Fish, and Neovim.
+<details>
+<summary><strong>What I’m learning</strong></summary>- How to structure a FastAPI project as the number of endpoints grows
+- How data structures affect memory use and performance in C++
+- When a design pattern makes code easier to change
+</details>
